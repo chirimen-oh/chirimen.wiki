@@ -18,9 +18,9 @@
 # 1. ソース直す
 
 これは、直す。それだけ。
-ただし、jsfiddleのコードを直した場合には、下記を実施してください。
+ただし、jsbinのコードを直した場合には、下記を実施してください。
 
-1. jsfiddle修正して保存するとURLが変わる
+1. jsbin修正して保存するとURLが変わる
 2. bookmark取り直す
 3. bookmarkをhtmlで保存
 4. env/_gc/bookmark/ の htmlを置き換え
