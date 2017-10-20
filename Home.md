@@ -7,6 +7,9 @@ CHIRIMEN for Raspberry Pi 3
   * [CHIRIMEN for Raspberry Pi 3 チュートリアル 3. I2C　応用編（その他のセンサー）](https://qiita.com/tadfmac/items/b17d8c6a35b31c495a36)
   * [CHIRIMEN for Raspberry Pi 3 チュートリアル 4. 最終回](https://qiita.com/tadfmac/items/d627f8d2fec3c5f8711b)
 
+* セットアップ
+  * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d)
+
 * 議論、提案
   * 基本は Issues ですが、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティングでも議論しながら進めています。
 * [開発＆リリース手順](Release)
