@@ -8,6 +8,7 @@ CHIRIMEN for Raspberry Pi 3
   * [CHIRIMEN for Raspberry Pi 3 チュートリアル 4. 最終回](https://qiita.com/tadfmac/items/d627f8d2fec3c5f8711b)
 
 * セットアップ
+  * [SD Image (20171017)](https://drive.google.com/file/d/0B4k_ph7hQTADcVVlYzR6a0lqX3M/view)
   * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d)
 
 * 議論、提案
