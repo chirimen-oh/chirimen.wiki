@@ -1,26 +1,44 @@
 ## Remote CHIRIMEN
-Remote CHIRIMEN では CHIRIMEN for Raspberry をベースに、PC やスマートフォンから RPi3 に接続した GPIO/I2C デバイスを制御する環境を作り、それを使ってバーチャルな世界 (PC やスマホの画面) とリアルな世界 (センサーやアクチュエーター) を連携させるプロトタイピングを行えるようにしています。
 
-NOTE: 元々の CHIRIMEN for Raspberry Pi 3 と異なりリモート接続になるため、フロントエンド (PC やスマホ側) の polyfill スクリプトとバックエンド (RPi3 側) の Node ブリッジサーバとの接続は単純な WebSocket で繋ぐだけでなく接続セッション管理などしっかりした対応をするのが望ましいが、まずは可能性を確認するため localhost 接続時と同様に単純に polyfill で remote 接続して利用する実装としています。
+Remote CHIRIMEN では CHIRIMEN for Raspberry をベースに、PC やスマートフォンのブラウザから RPi3 に接続した GPIO/I2C デバイスを制御する環境を作り、それを使ってバーチャルな世界 (PC やスマホのブラウザ画面) とリアルな世界 (センサーやアクチュエーター) を連携させるプロトタイピングを行えるようにしています。
 
 * Remote CHIRIMEN 用 polyfill 実装
   * https://github.com/akkyie/gc-vr
 
-### Remote CHIRIMEN x A-Frame
-PC 側の
+NOTE: 元々の CHIRIMEN for Rpi3 と異なりリモート接続になるため、フロントエンド (PC やスマホ側) の polyfill スクリプトとバックエンド (RPi3 側) の Node ブリッジサーバとの接続は単純な WebSocket で繋ぐだけでなく接続セッション管理などしっかりした対応をするのが望ましいが、まずは可能性を確認するため localhost 接続時と同様に単純に polyfill で remote 接続して利用する実装としています。
 
+### 通常の CHIRIMEN for Raspberry Pi 3 との違い
 
-* CHIRIMEN x A-Frame チュートリアル (CUI 編)
-  * https://hackmd.io/s/Bk45dTXnZ
-* CHIRIMEN x A-Frame チュートリアル (GUI 編)
-  * https://hackmd.io/s/Bk45dTXnZ
+使い方やコードの書き方は基本的には通常の CHIRIMEN for Rpi3 と同じです。それについては [チュートリアル集](Tutorial) をご覧ください。但し、最初 (GIPO/I2C デバイスを操作する前) に接続先の RPi3 の IP アドレスを CHIRIMEN for Rpi3 用のライブラリでデフォルトとしている localhost からリモートの RPi3 へと `navigator.setPolyfillServerURL` で書き換える必要があります。具体例は [L チカサンプル](https://jsfiddle.net/fwsjpq9t/8/) をご覧ください。
+
+```
+// 事前に RPi3 の IP アドレスを調べておき、RPi3 の IP アドレスを指定して WebSocket 接続させる 
+navigator.setPolyfillServerURL('ws://127.0.0.1/')
+```
+
 * Remote CHIRIMEN (x A-Frame) L チカサンプル
   * https://fiddle.jshell.net/fwsjpq9t/8/
   * 実行結果 iframe だけを表示 (スマホ確認用)
     * https://fiddle.jshell.net/fwsjpq9t/8/show/
 
-### 通常の CHIRIMEN for Raspberry Pi 3 との違い
+こちらのサンプルをフォークして [チュートリアル集](Tutorial)
 
+## Remote CHIRIMEN x A-Frame
+PC やスマホ側のブラウザ画面で表示する HTML に [A-Frame](https://aframe.io/) を利用することで、容易に VR の世界とリアルな世界を組み合わせてインタラクションを行うことができるようになります。
 
-### 使い方
+* CHIRIMEN x A-Frame チュートリアル (CUI 編)
+  * https://hackmd.io/s/Bk45dTXnZ
+* CHIRIMEN x A-Frame チュートリアル (GUI 編)
+  * https://hackmd.io/s/Bk45dTXnZ
+* Remote CHIRIMEN x A-Frame L チカサンプル
+  * https://fiddle.jshell.net/fwsjpq9t/8/
+  * 実行結果 iframe だけを表示 (スマホ確認用)
+    * https://fiddle.jshell.net/fwsjpq9t/8/show/
+* more sample coming...
+  * ...
 
+## FAQ
+良くある質問について以下にまとめます:
+
+* 質問
+  * 回答
