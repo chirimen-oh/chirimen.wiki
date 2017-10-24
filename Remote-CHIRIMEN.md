@@ -27,7 +27,7 @@ navigator.setPolyfillServerURL('ws://127.0.0.1/')
 PC やスマホ側のブラウザ画面で表示する HTML に [A-Frame](https://aframe.io/) を利用することで、容易に VR の世界とリアルな世界を組み合わせてインタラクションを行うことができるようになります。
 
 * CHIRIMEN x A-Frame チュートリアル (CUI 編)
-  * https://hackmd.io/s/Bk45dTXnZ
+  * https://hackmd.io/s/B1Yx9jsT-
 * CHIRIMEN x A-Frame チュートリアル (GUI 編)
   * https://hackmd.io/s/Bk45dTXnZ
 * Remote CHIRIMEN x A-Frame L チカサンプル
