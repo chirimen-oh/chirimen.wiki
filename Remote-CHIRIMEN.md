@@ -41,11 +41,13 @@ PC やスマホ側のブラウザ画面で表示する HTML に [A-Frame](https:
 良くある質問について以下にまとめます:
 
 ### Firefox から接続しようとするとセキュリティエラーで接続できない 
-Firefox から RPi3 への WebSocket 接続を仕様とすると `SecurityError: The operation is insecure.` というエラーがコンソールに表示されて接続できません。これは HTTPS のページ (jsfiddle など) から RPi3 のサーバ (HTTPS ではない) に接続しようとするときに Mixed Content (混在コンテンツ) に対するセキュリティ制限で繋がらないものです。
+コンソールに `SecurityError: The operation is insecure.` というエラーが表示されて接続できません。これは HTTPS のページ (jsfiddle など) から RPi3 のサーバ (HTTPS ではない) に接続しようとするときに Mixed Content (混在コンテンツ) に対するセキュリティ制限で繋がらないものです。
 
-Chrome を利用する場合も同様のセキュリティ制限がありますが、簡単にセキュリティ制限の解除が可能です。Chrome を使ってチュートリアル通りに接続許可してください。
+Chrome を利用する場合も同様のセキュリティ制限がありますが、簡単にセキュリティ制限の解除が可能です。Chrome を使って[チュートリアル](https://hackmd.io/s/Bk45dTXnZ)通りに接続許可してください。
 
 TODO: 回避策を確認して追記。
 
 ### Chrome から接続しようとするとセキュリティエラーで接続できない
+コンソールに `Mixed Content: The page at 'https://fiddle.jshell.net/...' was loaded over HTTPS, but attempted to connect to the insecure WebSocket endpoint 'ws://192.168...:33330/'. This request has been blocked; this endpoint must be available over WSS.` のようなエラーが表示されて接続できません。これは HTTPS のページ (jsfiddle など) から RPi3 のサーバ (HTTPS ではない) に接続しようとするときに Mixed Content (混在コンテンツ) に対するセキュリティ制限で繋がらないものです。
 
+アドレスバーに表示されている盾アイコンをクリックしてセキュリティ制限を解除することで接続可能になります。詳しくは[チュートリアル](https://hackmd.io/s/Bk45dTXnZ9を参照してください。
