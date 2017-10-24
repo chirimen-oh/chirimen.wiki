@@ -40,6 +40,11 @@ PC やスマホ側のブラウザ画面で表示する HTML に [A-Frame](https:
 ## FAQ
 良くある質問について以下にまとめます:
 
+
+### Uncaught TypeError: navigator.setPolyfillServerURL is not a function と表示される
+polyfill が読み込めていません。Mixed Content の許可をしているか確認してください。
+
+
 ### Firefox から接続しようとするとセキュリティエラーで接続できない 
 コンソールに `SecurityError: The operation is insecure.` というエラーが表示されて接続できません。これは HTTPS のページ (jsfiddle など) から RPi3 のサーバ (HTTPS ではない) に接続しようとするときに Mixed Content (混在コンテンツ) に対するセキュリティ制限で繋がらないものです。
 
