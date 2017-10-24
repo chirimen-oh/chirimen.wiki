@@ -7,7 +7,7 @@ CHIRIMEN for Raspberry Pi 3 のチュートリアル集です。
 * [CHIRIMEN for Raspberry Pi 3 チュートリアル 1. GPIO編](https://qiita.com/tadfmac/items/ebd01cfe46e30de70f3d)
   * マウスクリックで操作するブラウザ画面のボタンと物理スイッチ (タクトスイッチ) の両方で LED やモーターを制御するサンプルで GPIO の基本を学びます
 * [CHIRIMEN for Raspberry Pi 3 チュートリアル 2. I2C　基本編（ADT7410温度センサー）](https://qiita.com/tadfmac/items/36d5467f79b6fd3114fb)
-  * 光センサーの値をドライバーを使う場合と I2C API を直接操作する場合の 2 パターンで読み取ることで、I2C デバイス操作の基本を学びます。
+  * 光センサーの値をドライバーを使う場合と WebI2C API を直接操作する場合の 2 パターンで読み取ることで、I2C デバイス操作の基本を学びます。
 * [CHIRIMEN for Raspberry Pi 3 チュートリアル 3. I2C　応用編（その他のセンサー）](https://qiita.com/tadfmac/items/b17d8c6a35b31c495a36)
   * いろいろな I2C デバイスを接続したり、複数の I2C デバイスの同時操作について学びます。
 * [CHIRIMEN for Raspberry Pi 3 チュートリアル 4. 最終回](https://qiita.com/tadfmac/items/d627f8d2fec3c5f8711b)
