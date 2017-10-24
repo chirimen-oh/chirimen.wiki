@@ -51,3 +51,6 @@ TODO: 回避策を確認して追記。
 コンソールに `Mixed Content: The page at 'https://fiddle.jshell.net/...' was loaded over HTTPS, but attempted to connect to the insecure WebSocket endpoint 'ws://192.168...:33330/'. This request has been blocked; this endpoint must be available over WSS.` のようなエラーが表示されて接続できません。これは HTTPS のページ (jsfiddle など) から RPi3 のサーバ (HTTPS ではない) に接続しようとするときに Mixed Content (混在コンテンツ) に対するセキュリティ制限で繋がらないものです。
 
 アドレスバーに表示されている盾アイコンをクリックしてセキュリティ制限を解除することで接続可能になります。詳しくは[チュートリアル](https://hackmd.io/s/Bk45dTXnZ9を参照してください。
+
+### eduroam ネットワークでは RPi3 にネットワーク共有できない
+ネットワーク側の仕様です。他のネットワークを外部インターネット向けに利用して接続してください。
