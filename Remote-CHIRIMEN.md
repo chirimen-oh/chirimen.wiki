@@ -44,6 +44,9 @@ PC やスマホ側のブラウザ画面で表示する HTML に [A-Frame](https:
 ### Uncaught TypeError: navigator.setPolyfillServerURL is not a function と表示される
 polyfill が読み込めていません。Mixed Content の許可をしているか確認してください。
 
+### polyfill-mod.js:9 WebSocket connection to 'ws://127.0.0.1/' failed: Error in connection establishment: net::ERR_CONNECTION_REFUSED と表示される
+手元の RPi3 の IP アドレスを調べてそのアドレスの 33330 版ボードに接続するようにしてください。例えば IP が 192.168.2.20 であれば
+ `ws://192.168.2.20:33330` です。
 
 ### Firefox から接続しようとするとセキュリティエラーで接続できない 
 コンソールに `SecurityError: The operation is insecure.` というエラーが表示されて接続できません。これは HTTPS のページ (jsfiddle など) から RPi3 のサーバ (HTTPS ではない) に接続しようとするときに Mixed Content (混在コンテンツ) に対するセキュリティ制限で繋がらないものです。
