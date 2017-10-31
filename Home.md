@@ -11,7 +11,7 @@ CHIRIMEN for Raspberry Pi 3
   * [exampleが動作しないとき (セキュリティーエラー) の対処方法](https://qiita.com/tadfmac/items/2d7929fe3560c77fe867)
 
 * [動作確認済デバイス](Devices)
-  * サンプルコードがあるものやそれを流用して使えるデバイスを紹介します
+  * サンプルコードがあるものやそれを流用して使えるデバイスを紹介します。CHIRIMEN で何が (既存コードだけで簡単に) できるのかをイメージする参考にしてください。
 
 * 議論、提案
   * 基本は Issues ですが、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティングでも議論しながら進めています。
