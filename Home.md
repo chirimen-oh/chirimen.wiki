@@ -14,9 +14,9 @@ CHIRIMEN for Raspberry Pi 3
   * サンプルコードがあるものやそれを流用して使えるデバイスを紹介します。CHIRIMEN で何が (既存コードだけで簡単に) できるのかをイメージする参考にしてください。
 
 * 議論、提案
-  * 基本は Issues ですが、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティングでも議論しながら進めています。
+  * 基本は [Issues](https://github.com/chirimen-oh/chirimen-raspi3/issues) でやりとりするか、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティングで議論しながら進めています。皆さんの参加をお待ちしております！
 * [開発＆リリース手順](Release)
   * リリース用のファイルの更新や、実ハードウェアを使ってのテストをお忘れ無く。
 
 * その他
-  * [Remote CHIRIMEN](Remote-CHIRIMEN) - PC やスマホと CHIRIMEN (for RPi3) を連携させるプロトタイプです
+  * [Remote CHIRIMEN](Remote-CHIRIMEN) - PC やスマホと CHIRIMEN (for RPi3) を連携させるプロトタイプです。慶応大学の講義で利用実績あり。中央大学の講義でも利用予定。
