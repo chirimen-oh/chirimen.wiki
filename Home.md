@@ -9,6 +9,7 @@ CHIRIMEN for Raspberry Pi 3
 
 * トラブルシューティング
   * [exampleが動作しないとき (セキュリティーエラー) の対処方法](https://qiita.com/tadfmac/items/2d7929fe3560c77fe867)
+    * `WebSocket polyfill.js:xx connection to 'wss://localhost:33330' failed: Error in connection establishment: net::ERR_INSECURE_RESPONSE` というエラーが出たら https://localhost:33330 を開いて接続許可しましょう
 
 * [動作確認済デバイス](Devices)
   * サンプルコードがあるものやそれを流用して使えるデバイスを紹介します。CHIRIMEN で何が (既存コードだけで簡単に) できるのかをイメージする参考にしてください。
