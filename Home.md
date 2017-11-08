@@ -1,7 +1,14 @@
-CHIRIMEN for Raspberry Pi 3
+## CHIRIMEN for Raspberry Pi 3
+
+CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 
 * チュートリアル
   * [チュートリアルを集めているページ](Tutorial) をご覧ください。
+
+* 利用例などの記事
+  * 魔改造の日常ブログ
+    * [CHIRIMEN RPi3 にＡＤコンバータを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3.html)
+    * [CHIRIMEN RPi3 にGrove圧力センサーを付けてみる](http://makaizou.blogspot.jp/2017/11/chrimen-rpi3-grove.html)
 
 * セットアップ
   * [SD Image (20171017)](https://drive.google.com/file/d/0B4k_ph7hQTADcVVlYzR6a0lqX3M/view)
