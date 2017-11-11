@@ -11,7 +11,7 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
     * [CHIRIMEN RPi3 にGrove圧力センサーを付けてみる](http://makaizou.blogspot.jp/2017/11/chrimen-rpi3-grove.html)
 
 * セットアップ
-  * [SD Image (20171110)](https://download.chirimen.org/release/raspberry_pi_3/CHIRIMEN_Raspberry_pi_3_20171110-2.img.zip)
+  * [SD Image](http://download.chirimen.org/release/raspberry_pi_3/) - 日付を見て最新のイメージを選択してください
   * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d)
 
 * トラブルシューティング
