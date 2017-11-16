@@ -20,4 +20,8 @@ TODO: gpio や i2c ディレクトリに examples が入っているモノの情
 ドライバ: https://github.com/epli2/chirimen-raspi3-devices/tree/master/i2c/i2c-grove-adc  
 サンプルコード: https://github.com/epli2/chirimen-raspi3-devices/blob/master/drivers/i2c-grove-adc.js  
 
+### [I2C LCD Breakout](https://www.switch-science.com/catalog/1407/)
+ver.2017/10/17で動作確認(VDD 5V接続)
 
+ドライバ: https://github.com/epli2/chirimen-raspi3-devices/blob/master/drivers/i2c-lcd.js  
+サンプルコード: https://github.com/epli2/chirimen-raspi3-devices/tree/master/i2c/i2c-lcd  
