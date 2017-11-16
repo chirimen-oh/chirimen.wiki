@@ -17,8 +17,8 @@ TODO: gpio や i2c ディレクトリに examples が入っているモノの情
 ### [Grove I2C ADC](https://www.switch-science.com/catalog/1445/)
 [Grove Light Sensor](https://www.seeedstudio.com/Grove-Light-Sensor-p-746.html)を接続してver.2017/10/17で動作確認(VDD 3.3V接続)
 
-ドライバ: https://github.com/epli2/chirimen-raspi3-devices/tree/master/i2c/i2c-grove-adc  
-サンプルコード: https://github.com/epli2/chirimen-raspi3-devices/blob/master/drivers/i2c-grove-adc.js  
+ドライバ: https://github.com/epli2/chirimen-raspi3-devices/blob/master/drivers/i2c-grove-adc.js  
+サンプルコード: https://github.com/epli2/chirimen-raspi3-devices/tree/master/i2c/i2c-grove-adc  
 
 ### [I2C LCD Breakout](https://www.switch-science.com/catalog/1407/)
 ver.2017/10/17で動作確認(VDD 5V接続)
