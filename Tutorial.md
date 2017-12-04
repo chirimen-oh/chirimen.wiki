@@ -3,7 +3,7 @@
 CHIRIMEN for Raspberry Pi 3 のチュートリアル集です。
 
 * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する ](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d)
-  * 最新のSDイメージは[こちら](http://download.chirimen.org/release/raspberry_pi_3/)から新しいものをDLしてください。(上記チュートリアルのDL先はリンク切れしています)
+  * 最新のSDイメージは[こちら](http://download.chirimen.org/release/raspberry_pi_3/)を確認してしてください。
 
 * [CHIRIMEN for Raspberry Pi 3 Hello World](https://qiita.com/tadfmac/items/82817476615fdc7394b3)
   * [WebGPIO API](https://rawgit.com/browserobo/WebGPIO/master/) を使って `setInterval()` で定期的に LED を点滅するサンプルを動かしてみます
