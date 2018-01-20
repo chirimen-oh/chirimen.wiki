@@ -7,9 +7,10 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 
 * 利用例などの記事
   * 魔改造の日常ブログ
-    * [CHIRIMEN RPi3 にＡＤコンバータを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3.html)
-    * [CHIRIMEN RPi3 にGrove圧力センサーを付けてみる](http://makaizou.blogspot.jp/2017/11/chrimen-rpi3-grove.html)
-
+    * [CHIRIMEN RPi3 にＡＤコンバータを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3.html) _: IC2 ADコンバータ(MCP3425)を使う_
+    * [CHIRIMEN RPi3 にGrove圧力センサーを付けてみる](http://makaizou.blogspot.jp/2017/11/chrimen-rpi3-grove.html) _: I2C圧力センサーIC(HP206)を使う_
+    * [CHIRIMEN RPi3でモータを回してみよう](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_14.html) _: I2Cモータードライバ(DRV8830)でDCモータを使う_
+    * [CHIRIMEN RPi3 にＬＥＤ表示パネルを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_30.html) _: インテリジェントなI2C LEDマトリックスディスプレイをAdruinoで作成、それをコントロールする_
 * セットアップ
   * [OS Image](http://download.chirimen.org/release/raspberry_pi_3/) - 日付を見て最新のイメージを選択しダウンロード後、下のセットアップガイドに従ってください
   * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d) - (issue:ここでリンクされているOSイメージはなくなっています)
