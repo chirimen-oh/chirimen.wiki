@@ -6,7 +6,7 @@ CHIRIMEN for Raspberry Pi 3 のチュートリアル集です。
   * 最新のSDイメージは[こちら](http://download.chirimen.org/release/raspberry_pi_3/)を確認してしてください。
 
 * [CHIRIMEN for Raspberry Pi 3最新イメージ内のホームページ](https://cdn.rawgit.com/chirimen-oh/chirimen-raspi3/99305bf4/gc/top/index.html)　以下のチュートリアルやサンプルの最新版が入っています。
-   [ADCを使うサンプル](https://cdn.rawgit.com/chirimen-oh/chirimen-raspi3/99305bf4/gc/i2c/i2c-ADS1015/index.html)
+  * [ADCを使うサンプル](https://cdn.rawgit.com/chirimen-oh/chirimen-raspi3/99305bf4/gc/i2c/i2c-ADS1015/index.html)
 
 * [CHIRIMEN for Raspberry Pi 3 Hello World](https://qiita.com/tadfmac/items/82817476615fdc7394b3)
   * [WebGPIO API](https://rawgit.com/browserobo/WebGPIO/master/) を使って `setInterval()` で定期的に LED を点滅するサンプルを動かしてみます
