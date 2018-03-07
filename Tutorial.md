@@ -13,10 +13,11 @@ CHIRIMEN for Raspberry Pi 3 のチュートリアル集です。
   * 光センサーの値をドライバーを使う場合と WebI2C API を直接操作する場合の 2 パターンで読み取ることで、I2C デバイス操作の基本を学びます。
 * [CHIRIMEN for Raspberry Pi 3 チュートリアル 3. I2C　応用編（その他のセンサー）](https://qiita.com/tadfmac/items/b17d8c6a35b31c495a36)
   * いろいろな I2C デバイスを接続したり、複数の I2C デバイスの同時操作について学びます。
-* [CHIRIMEN for Raspberry Pi 3 チュートリアル 4. 最終回](https://qiita.com/tadfmac/items/d627f8d2fec3c5f8711b)
+* [CHIRIMEN for Raspberry Pi 3 チュートリアル 4. GPIO/I2C編 まとめ](https://qiita.com/tadfmac/items/d627f8d2fec3c5f8711b)
   * これまでの総括として GPIO と I2C の両方を組み合わせて温度センサー付き自動扇風機 (？) を作成します。
 
-* [CHIRIMEN for Raspberry Pi 3 で WebBluetooth](https://qiita.com/g200kg/items/28b3cc8c058bb49673a2#_reference-5b3ba776670a3c803896)
+* [CHIRIMEN for Raspberry Pi 3 チュートリアル 5. WebBluetooth 編
+](https://qiita.com/g200kg/items/28b3cc8c058bb49673a2#_reference-5b3ba776670a3c803896)
   * CHIRIMEN for Raspberry Pi 3 環境でWeb Bluetooth APIを制御するチュートリアルです。Web I2C APIや Web Audio APIと組み合わせて PLAYBULB (Bluetooth経由で制御可能なLEDライト) の制御を行います。 
 
 * [CHIRIMEN for Raspberry Pi 3 SDイメージ内のホームページ](https://cdn.rawgit.com/chirimen-oh/chirimen-raspi3/99305bf4/gc/top/index.html)　
