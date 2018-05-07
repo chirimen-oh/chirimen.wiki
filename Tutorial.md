@@ -18,7 +18,10 @@ CHIRIMEN for Raspberry Pi 3 のチュートリアル集です。
 
 * [CHIRIMEN for Raspberry Pi 3 チュートリアル 5. WebBluetooth 編
 ](https://qiita.com/g200kg/items/28b3cc8c058bb49673a2#_reference-5b3ba776670a3c803896)
-  * CHIRIMEN for Raspberry Pi 3 環境でWeb Bluetooth APIを制御するチュートリアルです。Web I2C APIや Web Audio APIと組み合わせて PLAYBULB (Bluetooth経由で制御可能なLEDライト) の制御を行います。 
+  * CHIRIMEN for Raspberry Pi 3 環境で Web Bluetooth API を制御するチュートリアルです。Web I2C API や Web Audio API と組み合わせて PLAYBULB (Bluetooth経由で制御可能なLEDライト) の制御を行います。 
+
+* [CHIRIMEN for Raspberry Pi 3 チュートリアル 6. ステッピングモーター編](https://qiita.com/g200kg/items/cfb737c07b9b6edced3e#_reference-a02b2718a46f1b3c7f6f)
+  * CHIRIMEN for Raspberry Pi 3 と Arduino を組み合わせてステップピングモーターを制御するチュートリアルです。I2C 接続した Arduino を利用することで μ 秒単位でモータードライバの制御を行います。
 
 * [CHIRIMEN for Raspberry Pi 3 SDイメージ内のホームページ](https://cdn.rawgit.com/chirimen-oh/chirimen-raspi3/99305bf4/gc/top/index.html)　
   * [GPIO,I2Cデバイスを使うサンプル](https://cdn.rawgit.com/chirimen-oh/chirimen-raspi3/99305bf4/gc/top/examples/)
