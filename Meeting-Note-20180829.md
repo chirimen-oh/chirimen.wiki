@@ -1,0 +1,39 @@
+- リポジトリのファイル配置
+  - tutorial にはチュートリアル専用コードだけ
+  - デバイスを動かすサンプル系は chrimen-raspi3 配下の gc に入れていく
+- バージョン管理
+  - polyfill はバージョン番号付けたファイルを同じディレクトリに入れていく
+  - polyfill ディレクトリだけ polyfil.chirimen.org にホストする？
+  - polyfill.js ファイル名？ chirimen-raspi3.js で sleep() 入れておく
+    - chirimen-raspi3-latest.js
+    - chirimen-raspi3-1.0.2.js
+- リリースの仕方
+  - まずテストする時点で tag をつけて issue を立てる
+  - リリース作業チェックリストを wiki のテンプレートからコピーして issue にはる
+  - チェックリストをみんなで埋めていく
+  - 適当な段階で beta or test リリースとかのイメージも作ってアップロード
+  - フルテストのチェックリストが埋まったら正式リリース
+  - 正式リリース前イメージは別のディレクトリに置く
+- リダイレクトサービス作る
+  - r.chirimen.org
+    - rebrandly か urls.js を自前サーバに適当にホストとして管理アカウントを共有する
+    - chirimen slack とかでスタッフグループ的なところで共有する
+
+- チュートリアルをホストする
+  - NO: chirimen.org/docs/tutorial/
+    - 既存の chirimen.org.githubio に tutorial リポジトリを統合する？
+  - THIS! tutorial.chirimen.org
+    - netlify 使える(笑)
+    - raspi3-tutorial.chirimen.org
+    - examples.chirimen.org ?
+    - 本当は wiki てきなもので簡単に contribute しやすいものにしたい
+    - 
+  - NOT chirimen.org/tutorial/
+- web サイト chirimen.org のアップデート
+  - 赤いちりめんはサポート終了宣言をしていく
+    - スイッチサイエンスに一言のお詫び by @stakagi
+  - 編集環境は docker でやりやすくなるとのこと
+  - tutorial へのリンクを目立つようにいれる
+- 
+  - 
+  - 
