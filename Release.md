@@ -42,6 +42,8 @@
 テストは、オンライン、オフライン両方のexampleでテストします。
 不具合があったら 1. に戻ってやりなおし。
 
+https://github.com/chirimen-oh/chirimen-raspi3/issues/24 を参考にするとテストが容易です。WebDINOにテスト用ハードが準備されています。
+
 # 3. リリース作業
 
 env/ をカレントに変更して、`release.sh` を実行すると、`release` フォルダに最新のリリースファイルができます。
@@ -52,7 +54,6 @@ env/ をカレントに変更して、`release.sh` を実行すると、`release
 まず、deployする前にテストを実施します。
 
 - imageファイルを作成 して、そのimageファイルを別のSDに焼き込んでからexamples 全試験
-* https://github.com/chirimen-oh/chirimen-raspi3/issues/24 を参考にするとテストが容易です。WebDINOにテスト用ハードが準備されています。
 
 テストが終わってから実際のdeploy作業を行います。
 
