@@ -8,8 +8,8 @@
  - polyfill / Bridge Serverを修正する場合: example 全て実デバイスでテスト
 3. テストリリース (コミュニティ内向け)
   - ある程度テストして公開したいタイミングで最小限のテストをしてコミュニティ向けにリリースする
-    - example を修正した場合: jsbin の example も新しくしてリンクの切替が必要
-    - polyfill / bridge server を修正した場合: jsbin の全 example を新しくしてリンクの切替が必要 (明らかに後方互換のある修正であれば既存の example から読み込む polyfill URL をアップデートするだけでも良い)
+    - example を修正した場合: jsbin の example も新しくして、中継システムのリンクの切替が必要(中継システムは個のリポジトリの外部にあるのでリポジトリの内容の変更は不要)
+    - polyfill / bridge server を修正した場合: jsbin の全 example を新しくして、同様に中継システムのリンクの切替が必要(明らかに後方互換のある修正であれば既存の example から読み込む polyfill URL をアップデートするだけでも良い)
   - github でテストリリース用タグを付けてリリース QA テストの issue をたてる
     - [Release Checklist](Release Checklist) に記載のチェックリストをコピペして実施したテストにチェックを入れる
   - 必要に応じてビルドイメージにして公開する
@@ -32,10 +32,7 @@
 ただし、jsbinのコードを直した場合には、下記を実施してください。
 
 1. jsbin修正して保存するとURLが変わる
-2. bookmark取り直す
-3. bookmarkをhtmlで保存
-4. env/_gc/bookmark/ の htmlを置き換え
-
+2. 該当する中継システムのリンクを同URLに切り替える
 
 # 2. テストする
 
