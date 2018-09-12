@@ -12,8 +12,12 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
     * [CHIRIMEN RPi3でモータを回してみよう](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_14.html) _: I2Cモータードライバ(DRV8830)でDCモータを使う_
     * [CHIRIMEN RPi3 にＬＥＤ表示パネルを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_30.html) _: インテリジェントなI2C LEDマトリックスディスプレイをAdruinoで作成、それをコントロールする_
 * セットアップ
-  * [OS Image](http://download.chirimen.org/release/raspberry_pi_3/) - 日付を見て最新のイメージを選択しダウンロード後、下のセットアップガイドに従ってください
-  * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d) - (issue:ここでリンクされているOSイメージはなくなっています)
+  * セットアップ済みSDイメージを使う方法
+    * [OS Image](http://download.chirimen.org/release/raspberry_pi_3/) - 日付を見て最新のイメージを選択しダウンロード後、下のセットアップガイドに従ってください
+    * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d) - (issue:ここでリンクされているOSイメージはなくなっています)
+  * 標準のRaspbianに自分でセットアップを行う方法
+    * 標準のRaspbian上で、setup.shを起動する(TBD)
+    * setup*.mdを参照して手動でセットアップする
 
 * トラブルシューティング
   * [exampleが動作しないとき (セキュリティーエラー) の対処方法](https://qiita.com/tadfmac/items/2d7929fe3560c77fe867)
