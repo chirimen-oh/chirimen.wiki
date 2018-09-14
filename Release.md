@@ -11,7 +11,7 @@
     - example を修正した場合: jsbin の example も新しくして、中継システムのリンクの切替が必要([中継システムはこのリポジトリの外側にある](https://github.com/chirimen-oh/tutorials/tree/master/RaspberryPi/examples/JSBinLinks)のでリポジトリ自身のの内容の変更は不要。ただし新しいexamplesを追加した場合は、中継システムにそのexample用の設定を追加したうえでこのリポジトリのexamplesのインデックスページ及びBookmarkへ中継システムへのリンクの追加が必要)
     - polyfill / bridge server を修正した場合: jsbin の全 example を新しくして、同様に中継システムのリンクの切替が必要(明らかに後方互換のある修正であれば既存の example から読み込む polyfill URL をアップデートするだけでも良い)
   - github でテストリリース用タグを付けてリリース QA テストの issue をたてる
-    - https://github.com/chirimen-oh/chirimen-raspi3/wiki/Release-Checklist に記載のチェックリストをコピペして実施したテストにチェックを入れる
+    - [[Release-Checklist]] に記載のチェックリストをコピペして実施したテストにチェックを入れる [[Release-Checklist]]
   - 必要に応じてビルドイメージにして公開する
     - **要詳細追記**
 
@@ -21,7 +21,7 @@
     - 既存 issue のチェックリストの残りを全てテストしてリリースする
   - 新規にビルドイメージを作ってリリースする場合
     - github でテストリリース用のタグを付けてリリース QA テストの issue をたてる
-    - [Release Checklist](Release Checklist) に記載のチェックリストをコピペして全てのテストを実施する
+    - [[Release-Checklist]] に記載のチェックリストをコピペして全てのテストを実施する
   - 全テストに通ったら github のタグに正式リリース用のタグを追加する
   - ビルドイメージを公開してアナウンス
 
