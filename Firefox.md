@@ -1,3 +1,5 @@
+以下の手順でChromiumの代わりにFirefox(ESR)を使えるようになるようです。
+
 - `sudo apt-get update`
 - `sudo apt-get install firefox-esr`
 - インストール後Firefoxを起動
