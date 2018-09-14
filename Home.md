@@ -32,5 +32,8 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 * [開発＆リリース手順](Release)
   * リリース用のファイルの更新や、実ハードウェアを使ってのテストをお忘れ無く。
 
+* Tips
+  * [[Firefox]]を使う
+
 * その他
   * [Remote CHIRIMEN](Remote-CHIRIMEN) - CHIRIMEN for Raspberry Pi3 は Raspberry Pi 3 単体で動作させるコンセプトですが、同じコードを使いながら PC やスマホと CHIRIMEN (for RPi3) を連携させることで PC やスマホのバーチャルな世界を RPi3 に接続したリアルデバイスで拡張するプロトタイピング環境 (のプロトタイプ)です。慶応大学の講義で利用実績あり。中央大学の講義でも利用予定。
