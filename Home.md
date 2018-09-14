@@ -3,7 +3,8 @@
 CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 
 * チュートリアル
-  * [チュートリアルを集めているページ](Tutorial) をご覧ください。
+  * https://github.com/chirimen-oh/tutorials/tree/master/RaspberryPi/JA
+  * [チュートリアルを集めているページ](Tutorial) もご覧ください。
 
 * 利用例などの記事
   * 魔改造の日常ブログ
