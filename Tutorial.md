@@ -1,6 +1,6 @@
 ## Tutorial
 
-CHIRIMEN for Raspberry Pi 3 のチュートリアル集です。以下の Qiita の記事は [GitHub 上の Tutorial 専用リポジトリ](https://github.com/chirimen-oh/tutorials) にもコピーされています。
+CHIRIMEN for Raspberry Pi 3 のチュートリアル集です。以下の Qiita の記事は [GitHub 上の Tutorial 専用リポジトリ](https://github.com/chirimen-oh/tutorials) にもコピー、更新されています。
 
 * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d)
   * 最新のSDイメージは[こちら](http://download.chirimen.org/release/raspberry_pi_3/)を確認してしてください。
