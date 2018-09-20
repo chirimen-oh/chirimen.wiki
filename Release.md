@@ -39,7 +39,7 @@
 テストは、オンライン、オフライン両方のexampleでテストします。
 不具合があったら 1. に戻ってやりなおし。
 
-https://github.com/chirimen-oh/chirimen-raspi3/issues/24 を参考にするとテストが容易です。WebDINOにテスト用ハードが準備されています。
+https://github.com/chirimen-oh/chirimen-raspi3/issues/24 を参考にするとテストが容易です。WebDINOにテスト用ハードが準備されています。このハードを用いた半自動テストセットが、gc/testSet/testAll.htmlです。　tts://localhost/testSet/testAll.html　で使います。
 
 # 3. リリース作業
 
