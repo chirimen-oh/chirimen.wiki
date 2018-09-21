@@ -28,7 +28,7 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
   * サンプルコードがあるものやそれを流用して使えるデバイスを紹介します。CHIRIMEN で何が (既存コードだけで簡単に) できるのかをイメージする参考にしてください。
 
 * 議論、提案
-  * 基本は [Issues](https://github.com/chirimen-oh/chirimen-raspi3/issues) でやりとりするか、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティングで議論しながら進めています。皆さんの参加をお待ちしております！
+  * 基本は [Issues](https://github.com/chirimen-oh/chirimen-raspi3/issues) でやりとりするか、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティング ([議事録は meeting リポジトリに](https://github.com/chirimen-oh/meeting)) で議論しながら進めています。皆さんの参加をお待ちしております！
 * [開発＆リリース手順](Release)
   * リリース用のファイルの更新や、実ハードウェアを使ってのテストをお忘れ無く。
 
