@@ -11,13 +11,14 @@
 
 
 ## 自動化できるかも
+* piShrink : https://github.com/Drewsif/PiShrink
 * ref:  https://translate.google.co.jp/translate?hl=ja&sl=de&tl=en&u=http%3A%2F%2Fwww.raspberry-pi-geek.de%2FMagazin%2F2017%2F08%2FMit-PiShrink-RasPi-Images-platzsparend-schrumpfen
 
-* 別のLinuxマシン上で・・
+* 別のLinuxマシン上で、CHIRIMEN環境入りSDをマウント(/dev/sdd)
 ``` shell
- $ mkdir ~ / bin
- $ wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh -P ~ / bin
- $ chmod + x ~ / bin / pishrink.sh 
+ $ mkdir ~/bin
+ $ wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh -P ~/bin
+ $ chmod +x ~/bin/pishrink.sh 
 
  $ lsblk
  NAME MAJ: MIN RM SIZE RO TYPE MOUNTPOINT
@@ -26,13 +27,13 @@
  |? sdd1 8:49 1 63M 0 part /run/media/[...]/boot
  |? sdd2 8:50 1 14,8G 0 part /run/media/[...]/0aed834e-8c8f-412d-a276-a26
 
- $ sudo dd if = / dev / sdd of = ~ / raspberry-pi.img
+ $ sudo dd if=/dev/sdd of=~/raspberry-pi.img
  15894831104 bytes (16 GB, 15 GiB) copied, 210 s, 75.7 MB / s
  31116288 + 0 records
  31116288 + 0 records off
  15931539456 bytes (16 GB, 15 GiB) copied, 210.459 s, 75.7 MB / s
 
- $ ls -alh ~ / raspberry-pi.img
+ $ ls -alh ~/raspberry-pi.img
  -rw-r - r-- 1 root root 15G 24. Feb 21:48 raspberry-pi.img 
 
  $ sudo pishrink.sh raspberry-pi.img raspberry-pi_pishrink.img
