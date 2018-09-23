@@ -72,6 +72,6 @@ _gc.zip と gc.zip ができます。
 全て終わったら githubへ反映・周知します。
 
 ### SDイメージ作成
-* (ここを参照)[https://github.com/chirimen-oh/chirimen-raspi3/wiki/SD-image-file-creation#user-content-%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82-using-pishrink]
+* [ここを参照](https://github.com/chirimen-oh/chirimen-raspi3/wiki/SD-image-file-creation#user-content-%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82-using-pishrink)
 
 おつかれさまでした。
