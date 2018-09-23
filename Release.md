@@ -8,7 +8,7 @@
  - polyfill / Bridge Serverを修正する場合: example 全て実デバイスでテスト
 3. テストリリース (コミュニティ内向け)
   - ある程度テストして公開したいタイミングで最小限のテストをしてコミュニティ向けにリリースする
-    - example を修正した場合: jsbin の example も新しくして、中継システムのリンクの切替が必要([中継システムはこのリポジトリの外側にある](https://github.com/chirimen-oh/tutorials/tree/master/RaspberryPi/examples/JSBinLinks)のでリポジトリ自身のの内容の変更は不要。ただし新しいexamplesを追加した場合は、中継システムにそのexample用の設定を追加したうえでこのリポジトリのexamplesのインデックスページ及びBookmarkへ中継システムへのリンクの追加が必要)
+    - example を修正した場合: jsbin の example も新しくして、中継システムのリンクの切替が必要([中継システムはこのリポジトリの外側のここにある](https://github.com/chirimen-oh/r.chirimen.org)のでリポジトリ自身のの内容の変更は不要。ただし新しいexamplesを追加した場合は、中継システムにそのexample用の設定を追加したうえでこのリポジトリのexamplesのインデックスページ及びBookmarkへ中継システムへのリンクの追加が必要)
     - polyfill / bridge server を修正した場合: jsbin の全 example を新しくして、同様に中継システムのリンクの切替が必要(明らかに後方互換のある修正であれば既存の example から読み込む polyfill URL をアップデートするだけでも良い)
   - github でテストリリース用タグを付けてリリース QA テストの issue をたてる
     - [[Release-Checklist]] に記載のチェックリストをコピペして実施したテストにチェックを入れる [[Release-Checklist]]
@@ -71,7 +71,9 @@ _gc.zip と gc.zip ができます。
 
 全て終わったら githubへ反映・周知します。
 
-### SDイメージ作成
-* [ここを参照](https://github.com/chirimen-oh/chirimen-raspi3/wiki/SD-image-file-creation#user-content-%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82-using-pishrink)
+## SDイメージ作成
+* Raspbian imgでSDイメージ作成し起動
+* setup.sh
+* CHIRIMENイメージ作成：[ここを参照](https://github.com/chirimen-oh/chirimen-raspi3/wiki/SD-image-file-creation#user-content-%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82-using-pishrink)
 
 おつかれさまでした。
