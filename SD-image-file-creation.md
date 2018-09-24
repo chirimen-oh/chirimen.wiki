@@ -19,7 +19,7 @@
 ### 作成手順
 * Raspbian with Desktop imgをDLし、SDを作る
 * https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
-  * インストはWiFiは使わずEtherを使うほうがベター(wifi id,pwの混入を考慮)
+  * WiFiは使わずEtherを使うほうがベター(wifi id,pwの混入を考慮)
   * history -cでインスト履歴は消したほうがベター
 * 別のLinuxマシン上で、上まででセットアップしたCHIRIMEN環境入りSDをマウントし下記の手順でimgを作成する
   * 下記は/dev/sddにマウントした例)
