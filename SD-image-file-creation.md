@@ -1,4 +1,4 @@
-## for Windows (こちらの方法は次章PiShrinkを使う方法で置き換え
+## for Windows (こちらの方法は次章PiShrinkを使う方法で置き換え)
 * Raspbian with Desktop imgをDLしてSDを作って
 * https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
 * https://gist.github.com/tadfmac/2779560df7296201a1687f25ddce3d67
