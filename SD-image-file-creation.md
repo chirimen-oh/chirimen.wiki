@@ -1,4 +1,4 @@
-## for Windows
+## for Windows (こちらの方法は次章PiShrinkを使う方法で置き換え
 * Raspbian with Desktop imgをDLしてSDを作って
 * https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
 * https://gist.github.com/tadfmac/2779560df7296201a1687f25ddce3d67
@@ -10,13 +10,21 @@
 
 
 
-## 自動化できるかも (using PiShrink)
+## SDイメージ作成の自動化 (using PiShrink)
 2018/9/23 パーティションの自動拡張も含め、動作確認できました。
 * Ref.
   * piShrink : https://github.com/Drewsif/PiShrink
   * Tips:  https://translate.google.co.jp/translate?hl=ja&sl=de&tl=en&u=http%3A%2F%2Fwww.raspberry-pi-geek.de%2FMagazin%2F2017%2F08%2FMit-PiShrink-RasPi-Images-platzsparend-schrumpfen
 
-* 別のLinuxマシン上(use Ubuntu 16.10 and up)で、CHIRIMEN環境入りSDをマウント(/dev/sdd)
+### 作成手順
+* Raspbian with Desktop imgをDLし、SDを作る
+* https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
+  * インストはWiFiは使わずEtherを使うほうがベター(wifi id,pwの混入を考慮)
+  * history -cでインスト履歴は消したほうがベター
+* 別のLinuxマシン上で、上まででセットアップしたCHIRIMEN環境入りSDをマウントし下記の手順でimgを作成する
+  * 下記は/dev/sddにマウントした例)
+  * Ubuntu 16.10以上が推奨されている。別の、より大きいパーティションを持ったRaspbianでも処理できました。
+
 ``` shell
  $ mkdir ~/bin
  $ wget https://raw.githubusercontent.com/Drewsif/PiShrink/master/pishrink.sh -P ~/bin
