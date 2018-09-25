@@ -22,8 +22,8 @@
   * WiFiは使わずEtherを使うほうがベター(wifi id,pwの混入を考慮)
   * history -cでインスト履歴は消したほうがベター
 * 別のLinuxマシン上で、上まででセットアップしたCHIRIMEN環境入りSDをマウントし下記の手順でimgを作成する
-  * 下記は/dev/sddにマウントした例)
-  * Ubuntu 16.10以上が推奨されている。別の、より大きいパーティションを持ったRaspbianでも処理できました。
+  * 下記は/dev/sddにマウントした例
+  * Ubuntu 16.10以上がpishrinkでは推奨されている。別の、より大きい空き領域を持ったRaspbianを使っても処理できました。
 
 ``` shell
  $ mkdir ~/bin
