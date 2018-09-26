@@ -11,10 +11,13 @@
 - [ ] デスクトップ壁紙左下の日時が更新されていること
 - [ ] ブックマークのリンクが正しくアクセスできること
   - [ ] Local Contents
-  - [ ] r.chirimen.org経由でのExamples/JSBin
+  - [ ] Examples/JSBin (via r.chirimen.org)
   - [ ] tutorials/github (rawgit)
 - [ ] Topコンテンツ
-- [ ] Examplesインデックスコンテンツ(全てのExamplesへの正しいリンクがあること)
+- [ ] Examplesインデックスコンテンツ(全てのExamplesへの正しくアクセスできるリンクがあること)
+ - [ ] 回路図もしくは解説ページ
+ - [ ] Local Examples
+ - [ ] jsBin (via w.chirimen.org)
 
 ## Local Examplesが正しく動くこと
 - [ ] GPIO 
@@ -23,4 +26,5 @@
 - [ ] I2C
   - [ ] Partial Test Pass : 2C-ADT7410を含む少なくとも二つ以上のExamplesが動作すること
   - [ ] Full Test Pass : I2C-canzasi-blink及びI2C-arduino-steppingMotorを除く全てのExamplesが動作すること 
+- [ ] もしくは lohocahost://testSet/testAll.html　を　フルテスト専用ボード(@webDINO)を用いてテスト
 
