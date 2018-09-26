@@ -26,5 +26,5 @@
 - [ ] I2C
   - [ ] Partial Test Pass : 2C-ADT7410を含む少なくとも二つ以上のExamplesが動作すること
   - [ ] Full Test Pass : I2C-canzasi-blink及びI2C-arduino-steppingMotorを除く全てのExamplesが動作すること 
-- [ ] もしくは lohocahost://testSet/testAll.html　を　フルテスト専用ボード(@webDINO)を用いてテスト
+- [ ] もしくは localhost://testSet/testAll.html　を　フルテスト専用ボード(@webDINO)を用いてテスト
 
