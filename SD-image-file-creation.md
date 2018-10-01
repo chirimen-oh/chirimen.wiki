@@ -6,6 +6,7 @@
 
 ## 作成手順
 * [Raspbian with Desktop img](https://www.raspberrypi.org/downloads/raspbian/)をDLし、SDを作る
+  * [Etcher](https://etcher.io/)や[Win32DiskImager](https://sourceforge.net/projects/win32diskimager/)を使ってSDに書き込める
 * https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
   * WiFiは使わずEtherを使うほうがベター(wifi id,pwの混入を考慮)
   * history -cでインスト履歴は消したほうがベター
