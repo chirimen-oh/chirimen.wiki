@@ -1,10 +1,10 @@
-## SDイメージ作成の自動化 (using PiShrink)
+# SDイメージ作成の自動化手順書 (using PiShrink)
 2018/9/23 パーティションの自動拡張も含め、動作確認できました。
 * Ref.
   * piShrink : https://github.com/Drewsif/PiShrink
   * Tips:  https://translate.google.co.jp/translate?hl=ja&sl=de&tl=en&u=http%3A%2F%2Fwww.raspberry-pi-geek.de%2FMagazin%2F2017%2F08%2FMit-PiShrink-RasPi-Images-platzsparend-schrumpfen
 
-### 作成手順
+## 作成手順
 * Raspbian with Desktop imgをDLし、SDを作る
 * https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
   * WiFiは使わずEtherを使うほうがベター(wifi id,pwの混入を考慮)
@@ -49,7 +49,7 @@
 ```
 
 
-## ~~for Windows (Obsoluted 前章PiShrinkを使う方法で置き換えましょう)~~
+# ~~for Windows (Obsoluted 前章PiShrinkを使う方法で置き換えましょう)~~
 * ~~Raspbian with Desktop imgをDLしてSDを作って~~
 * ~~https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする~~
 * ~~https://gist.github.com/tadfmac/2779560df7296201a1687f25ddce3d67~~
