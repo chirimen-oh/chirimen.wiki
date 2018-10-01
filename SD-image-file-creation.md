@@ -1,15 +1,3 @@
-## for Windows (次章PiShrinkを使う方法で置き換えましょう)
-* Raspbian with Desktop imgをDLしてSDを作って
-* https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
-* https://gist.github.com/tadfmac/2779560df7296201a1687f25ddce3d67
-  * 上記の手順は、Macようとなっているが、まったく同じ操作をubuntuでもできる
-  * history -cでインスト履歴は消したほうが新設
-  * インスト時はWiFiは使わないほうがベター(wifi id,pwが入っちゃうので)
-* 狭まったパーティションを広げる操作は、imgをDLしたユーザ側で行わないとならない　が、以下で自動拡張ができるかも
-  * https://dev.classmethod.jp/hardware/raspberrypi-backup-restore/
-
-
-
 ## SDイメージ作成の自動化 (using PiShrink)
 2018/9/23 パーティションの自動拡張も含め、動作確認できました。
 * Ref.
@@ -60,4 +48,14 @@
  -rw-r - r-- 1 root root 1.6G 27. Feb 11:30 raspberry-pi_pishrink.img
 ```
 
+
+## ~~for Windows (次章PiShrinkを使う方法で置き換えましょう)~~
+* ~~Raspbian with Desktop imgをDLしてSDを作って~~
+* ~~https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする~~
+* ~~https://gist.github.com/tadfmac/2779560df7296201a1687f25ddce3d67~~
+  * ~~上記の手順は、Macようとなっているが、まったく同じ操作をubuntuでもできる~~
+  * ~~history -cでインスト履歴は消したほうが新設~~
+  * ~~インスト時はWiFiは使わないほうがベター(wifi id,pwが入っちゃうので)~~
+* ~~狭まったパーティションを広げる操作は、imgをDLしたユーザ側で行わないとならない　が、以下で自動拡張ができるかも~~
+  * ~~https://dev.classmethod.jp/hardware/raspberrypi-backup-restore/~~
 
