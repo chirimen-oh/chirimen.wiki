@@ -5,7 +5,7 @@
   * Tips:  https://translate.google.co.jp/translate?hl=ja&sl=de&tl=en&u=http%3A%2F%2Fwww.raspberry-pi-geek.de%2FMagazin%2F2017%2F08%2FMit-PiShrink-RasPi-Images-platzsparend-schrumpfen
 
 ## 作成手順
-* Raspbian with Desktop imgをDLし、SDを作る
+* [Raspbian with Desktop img](https://www.raspberrypi.org/downloads/raspbian/)をDLし、SDを作る
 * https://github.com/chirimen-oh/chirimen-raspi3/blob/master/setup.sh を使ってCHIRIMEN環境をセットアップする
   * WiFiは使わずEtherを使うほうがベター(wifi id,pwの混入を考慮)
   * history -cでインスト履歴は消したほうがベター
