@@ -4,7 +4,7 @@
 
 2018/9/23 パーティションの自動拡張も含め、動作確認できました。
 * Ref.
-  * piShrink : https://github.com/Drewsif/PiShrink
+  * PiShrink : https://github.com/Drewsif/PiShrink
   * Tips:  https://translate.google.co.jp/translate?hl=ja&sl=de&tl=en&u=http%3A%2F%2Fwww.raspberry-pi-geek.de%2FMagazin%2F2017%2F08%2FMit-PiShrink-RasPi-Images-platzsparend-schrumpfen
 
 ## 作成手順
