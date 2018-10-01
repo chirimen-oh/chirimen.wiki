@@ -1,4 +1,7 @@
 # SDイメージ作成の自動化手順書 (using PiShrink)
+
+手作業による不確実性がないCHIRIMEN SDイメージ作成のための手順書です。
+
 2018/9/23 パーティションの自動拡張も含め、動作確認できました。
 * Ref.
   * piShrink : https://github.com/Drewsif/PiShrink
