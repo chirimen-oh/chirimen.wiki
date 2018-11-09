@@ -29,8 +29,9 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 
 * 議論、提案
   * 基本は [Issues](https://github.com/chirimen-oh/chirimen-raspi3/issues) でやりとりするか、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティング ([議事録は meeting リポジトリに](https://github.com/chirimen-oh/meeting)) で議論しながら進めています。皆さんの参加をお待ちしております！
-* [開発＆リリース手順](Release)
-  * リリース用のファイルの更新や、実ハードウェアを使ってのテストをお忘れ無く。
+* 開発＆リリース手順
+  * [リリース手順](Release): リリース用のファイルの更新や、実ハードウェアを使ってのテストをお忘れ無く。
+  * [サンプル・ドライバの追加]: /gc/contrib/ 下への追加は上記のリリース手順に依らず行って構いません。/gc/top/examples/index.html#advanced　下への追加サンプルの項目追加についても同様。
 
 * Tips
   * Chromium の代わりに [[Firefox]] を使う
