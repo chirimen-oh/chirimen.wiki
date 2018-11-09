@@ -2,7 +2,7 @@
 
 * /gc/contrib/ 下への追加は[リリース手順](Release)に依らず行って構いません。
 * /gc/top/examples/index.html#advanced　下への追加サンプルの項目追加についても同様です。
-** /gc/top/examples/index.html　は、リリースされたCHIRIMEN SDイメージのExamplesページからgithub pages経由でリンクが張られていますので、登録したものがインターネット経由で参照可能になります。
+  * /gc/top/examples/index.html　は、リリースされたCHIRIMEN SDイメージのExamplesページからgithub pages経由でリンクが張られていますので、登録したものがインターネット経由で参照可能になります。
 
 ## 公式検証済みデバイス・サンプルへの移行
 公式検証済みへ移行するには、以下の手順を踏みます。
