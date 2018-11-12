@@ -1,5 +1,5 @@
-# 公式な検証前の、コミュニティが開発し個人的に確認したサンプルやデバイスの登録方法
-
+# 公式な検証前の、コミュニティメンバーが開発し個人的に確認したサンプルやデバイスの登録方法
+* /gc/contrib/ に登録する
 * /gc/contrib/ 下への追加は[リリース手順](Release)に依らず行って構いません。
 * /gc/top/examples/index.html#advanced　下への追加サンプルの項目追加についても同様です。
   * /gc/top/examples/index.html　は、リリースされたCHIRIMEN SDイメージのExamplesページからgithub pagesとしてリンクが張られていますので、登録したものがインターネット経由で参照可能になります。
