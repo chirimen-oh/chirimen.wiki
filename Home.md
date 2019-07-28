@@ -5,6 +5,11 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 - [チュートリアル](https://tutorial.chirimen.org/raspi3/)
   - [Hello Real World](https://tutorial.chirimen.org/raspi3/hellorealworld)
   - [トラブルシューティング](https://tutorial.chirimen.org/raspi3/debug)
+- サポートデバイス
+  - Raspberry Pi 3B or 3B+
+    - 3A, 4B については技適通過し次第検証・対応予定
+  - サポートを確認済みの周辺デバイスは回路図・サンプルコード・ドライバを [gc ディレクトリ](https://github.com/chirimen-oh/chirimen-raspi3/tree/master/gc) に同梱しています
+    - 一覧は [Examle ページを参照](http://chirimen.org/chirimen-raspi3/gc/top/examples/)
 
 * 利用例などの記事
   * 魔改造の日常ブログ
@@ -12,16 +17,6 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
     * [CHIRIMEN RPi3 にGrove圧力センサーを付けてみる](http://makaizou.blogspot.jp/2017/11/chrimen-rpi3-grove.html) _: I2C圧力センサーIC(HP206)を使う_
     * [CHIRIMEN RPi3でモータを回してみよう](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_14.html) _: I2Cモータードライバ(DRV8830)でDCモータを使う_
     * [CHIRIMEN RPi3 にＬＥＤ表示パネルを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_30.html) _: インテリジェントなI2C LEDマトリックスディスプレイをAdruinoで作成、それをコントロールする_
-* セットアップ
-  * セットアップ済みSDイメージを使う方法
-    * [OS Image](http://download.chirimen.org/release/raspberry_pi_3/) - 日付を見て最新のイメージを選択しダウンロード後、下のセットアップガイドに従ってください
-    * [SDカードへ CHIRIMEN for Raspberry Pi 3 環境を構築する](https://gist.github.com/tadfmac/527b31a463df0c9de8c30a598872344d) - (issue:ここでリンクされているOSイメージはなくなっています)
-  * 標準のRaspbianに自分でセットアップを行う方法
-    * 標準のRaspbian上で、setup.shを起動する(TBD)
-    * setup*.mdを参照して手動でセットアップする
-
-* [動作確認済デバイス](Devices)
-  * サンプルコードがあるものやそれを流用して使えるデバイスを紹介します。CHIRIMEN で何が (既存コードだけで簡単に) できるのかをイメージする参考にしてください。
 
 * 議論、提案
   * 基本は [Issues](https://github.com/chirimen-oh/chirimen-raspi3/issues) でやりとりするか、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティング ([議事録は meeting リポジトリに](https://github.com/chirimen-oh/meeting)) で議論しながら進めています。皆さんの参加をお待ちしております！
