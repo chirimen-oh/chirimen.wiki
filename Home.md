@@ -2,8 +2,9 @@
 
 CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 
-* チュートリアル
-  * https://tutorial.chirimen.org/
+- [チュートリアル](https://tutorial.chirimen.org/raspi3/)
+  - [Hello Real World](https://tutorial.chirimen.org/raspi3/hellorealworld)
+  - [トラブルシューティング](https://tutorial.chirimen.org/raspi3/debug)
 
 * 利用例などの記事
   * 魔改造の日常ブログ
@@ -18,10 +19,6 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
   * 標準のRaspbianに自分でセットアップを行う方法
     * 標準のRaspbian上で、setup.shを起動する(TBD)
     * setup*.mdを参照して手動でセットアップする
-
-* トラブルシューティング
-  * [exampleが動作しないとき (セキュリティーエラー) の対処方法](https://qiita.com/tadfmac/items/2d7929fe3560c77fe867)
-    * `WebSocket polyfill.js:xx connection to 'wss://localhost:33330' failed: Error in connection establishment: net::ERR_INSECURE_RESPONSE` というエラーが出たら https://localhost:33330 を開いて接続許可しましょう
 
 * [動作確認済デバイス](Devices)
   * サンプルコードがあるものやそれを流用して使えるデバイスを紹介します。CHIRIMEN で何が (既存コードだけで簡単に) できるのかをイメージする参考にしてください。
