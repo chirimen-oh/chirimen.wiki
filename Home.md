@@ -8,8 +8,8 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
 - サポートデバイス
   - Raspberry Pi 3B or 3B+
     - 3A, 4B については技適通過し次第検証・対応予定
-  - サポートを確認済みの周辺デバイスは回路図・サンプルコード・ドライバを [gc ディレクトリ](https://github.com/chirimen-oh/chirimen-raspi3/tree/master/gc) に同梱しています
-    - 一覧は [Examle ページを参照](http://chirimen.org/chirimen-raspi3/gc/top/examples/)
+  - サポートを確認済みデバイスは回路図・サンプルコード・ドライバを [gc ディレクトリ](https://github.com/chirimen-oh/chirimen-raspi3/tree/master/gc) に同梱しています。一覧は [Examle ページを参照](http://chirimen.org/chirimen-raspi3/gc/top/examples/) してください。
+  - その他に対応が確認されているデバイスは [Diveces ページも参考に](Diveces)
 
 * 利用例などの記事
   * 魔改造の日常ブログ
