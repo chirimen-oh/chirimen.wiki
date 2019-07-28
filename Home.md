@@ -11,13 +11,6 @@ CHIRIMEN for Raspberry Pi 3 に関する情報源を集めています。
   - サポートを確認済みデバイスは回路図・サンプルコード・ドライバを [gc ディレクトリ](https://github.com/chirimen-oh/chirimen-raspi3/tree/master/gc) に同梱しています。一覧は [Examle ページを参照](http://chirimen.org/chirimen-raspi3/gc/top/examples/) してください。
   - その他に対応が確認されているデバイスは [Devices ページも参考に](Devices)
 
-* 利用例などの記事
-  * 魔改造の日常ブログ
-    * [CHIRIMEN RPi3 にＡＤコンバータを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3.html) _: IC2 ADコンバータ(MCP3425)を使う_
-    * [CHIRIMEN RPi3 にGrove圧力センサーを付けてみる](http://makaizou.blogspot.jp/2017/11/chrimen-rpi3-grove.html) _: I2C圧力センサーIC(HP206)を使う_
-    * [CHIRIMEN RPi3でモータを回してみよう](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_14.html) _: I2Cモータードライバ(DRV8830)でDCモータを使う_
-    * [CHIRIMEN RPi3 にＬＥＤ表示パネルを接続する](http://makaizou.blogspot.jp/2017/11/chirimen-rpi3_30.html) _: インテリジェントなI2C LEDマトリックスディスプレイをAdruinoで作成、それをコントロールする_
-
 * 議論、提案
   * 基本は [Issues](https://github.com/chirimen-oh/chirimen-raspi3/issues) でやりとりするか、[CHIRIMEN コミュニティ Slack](https://chirimen-oh.slack.com/) やオフラインミーティング ([議事録は meeting リポジトリに](https://github.com/chirimen-oh/meeting)) で議論しながら進めています。皆さんの参加をお待ちしております！
 
