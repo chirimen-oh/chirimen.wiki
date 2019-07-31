@@ -20,3 +20,12 @@ ver.2017/10/17で動作確認(VDD 5V接続)
 
 ドライバ: https://github.com/epli2/chirimen-raspi3-devices/blob/master/drivers/i2c-lcd.js  
 サンプルコード: https://github.com/epli2/chirimen-raspi3-devices/tree/master/i2c/i2c-lcd  
+
+## CHIRIMEN for Raspberry Pi 3 で利用できないデバイス
+
+### [超音波センサー SRF02](http://akizukidenshi.com/catalog/g/gM-06685/)
+
+未サポート
+
+ドライバ: https://github.com/chirimen-oh/chirimen-raspi3/blob/84ad6ee932a11b871f91fe026f7fed027b74bdf3/_gc/unsupported/gc/drivers/i2c-SRF02.js
+サンプルコード: https://github.com/chirimen-oh/chirimen-raspi3/tree/84ad6ee932a11b871f91fe026f7fed027b74bdf3/_gc/unsupported/gc/i2c/i2c-SRF02
