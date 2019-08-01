@@ -66,17 +66,6 @@ env/ をカレントに変更して、`release.sh` を実行すると、`release
 
 ## deploy
 
-### release/cdn/ フォルダ
-
-これは、ホスティングURLへコピーするファイルです。
-10/17版までは、`https://mz4u.net/libs/gc2/` にコピーしていました。
-
-### release/env/ フォルダ
-
-_gc.zip と gc.zip ができます。
-こちらも wget で取得可能なURL (setup-ja.md に記載のURL)にコピーします。
-10/17版までは、`https://mz4u.net/libs/gc2/env/` にコピーしていました。
-
 ### gitへadd -> commit
 
 全て終わったら githubへ反映・周知します。
