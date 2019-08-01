@@ -1,25 +1,32 @@
-# CHIRIMEN for Raspberry Pi 3 (GreenCHIRIMEN) リリース手順
+# CHIRIMEN for Raspberry Pi 3 リリース手順
 
 基本的に下記 1,2 のフローを回します。
 
 1. ソースを直す
-
 2. テストする (ソース直したら必ず実際のデバイス使い実施)
- - exampleを修正する場合: 対象のデバイスを使ったコードを必ずテスト。
- - polyfill / Bridge Serverを修正する場合: example 全て実デバイスでテスト
+  - exampleを修正する場合:
+    - 対象のデバイスの実機テストをローカルファイルと CodeSandbox でテスト
+  - polyfill / Bridge Serverを修正する場合:
+    - すべての Certified デバイスの examples を実機テスト
 3. テストリリース (コミュニティ内向け)
   - ある程度テストして公開したいタイミングで最小限のテストをしてコミュニティ向けにリリースする
-    - example を修正した場合: jsbin の example も新しくして、中継システムのリンクの切替が必要([中継システムはこのリポジトリの外側のここにある](https://github.com/chirimen-oh/r.chirimen.org))のでリポジトリ自身のの内容の変更は不要。ただし新しいexamplesを追加した場合は、中継システムにそのexample用の設定を追加したうえでこのリポジトリのexamplesのインデックスページ及びBookmarkへ中継システムへのリンクの追加が必要)
-      - JSBIN上のpolyfill.js, I2Cデバイスドライバ.jsのリンク先については　https://github.com/chirimen-oh/chirimen-raspi3/issues/47 の検討結果に準拠してください。
-    - コンテンツのテストはrawgitを使うこともできます。　例えば　https://rawgit.com/chirimen-oh/chirimen-raspi3/master/gc/top/index.html
-    - polyfill / bridge server を修正した場合: jsbin の全 example を新しくして、同様に中継システムのリンクの切替が必要(明らかに後方互換のある修正であれば既存の example から読み込む polyfill URL をアップデートするだけでも良い)
-  - github でテストリリース用タグを付けてリリース QA テストの issue をたてる
+  - example を修正した場合:
+    - JSBin の example も更新する。既存のものを開いて編集、Ctrl+S で保存すると新しい https://jsbin.com/{newid}/edit のような URL に切り替わるのでその新しい newid を の URL が付与されるのでその [URL のリダイレクト定義](https://github.com/chirimen-oh/r.chirimen.org/blob/master/_redirects) に設定する。
+    - ブックマークや example 一覧ページなどは JSBin にリダイレクト URL (http://r.chirimen.org/...) でリンクしているので変更不要。
+  - example を追加・削除した場合:
+    - [URL のリダイレクト定義](https://github.com/chirimen-oh/r.chirimen.org/blob/master/_redirects)、[examples 一覧ページ](https://github.com/chirimen-oh/chirimen-raspi3/tree/master/gc/top/examples) 等への追加・削除を忘れずに
+  - example から polyfill やデバイスドライバは npm module にして package.json を用意し、 インストールした node_modules 配下のものを読み込むようにしてください。これは [CodeSandbox が node_module 配下のファイルをリポジトリにコミットしていなければ読み込めない問題](https://github.com/chirimen-oh/chirimen-raspi3/issues/68#issuecomment-516414991) があるためです。
+    - JSBIN上のpolyfill.js, I2Cデバイスドライバ.jsのリンク先については　https://github.com/chirimen-oh/chirimen-raspi3/issues/47 の検討結果に準拠してください。
+  - gc 配下のファイルだけでなく JSBin のファイルの更新も忘れずに
+  - [examples ページ](http://chirimen.org/chirimen-raspi3/gc/top/examples/) とそのリンク先のチェックも忘れずに
+  - polyfill / bridge server を修正した場合:
+    - jsbin の全 example を新しくして、[リダイレクト定義](https://github.com/chirimen-oh/r.chirimen.org/blob/master/_redirects) の更新が必要 (明らかに後方互換のある修正であれば既存の example から読み込む polyfill URL をアップデートするだけでも良い)
+  - github でテストリリース用タグを付けてリリースし、QA テストの issue をたてる
     - [[Release-Checklist]] に記載のチェックリストをコピペして実施したテストにチェックを入れる [[Release-Checklist]]
   - 必要に応じてビルドイメージにして公開する
     - **要詳細追記**
-
 4. 正式リリース (外部向けリリース)
-  - ビルドイメージをユーザ向けに公開する前に、必ずフルテストを行う
+  - ビルドイメージをユーザ向けに公開する前に、全 Certified デバイスのフルテストを行う
   - テストリリースしたビルドをそのままリリースしたい場合
     - 既存 issue のチェックリストの残りを全てテストしてリリースする
   - 新規にビルドイメージを作ってリリースする場合
