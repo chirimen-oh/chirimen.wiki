@@ -34,7 +34,8 @@
     - [[Release-Checklist]] に記載のチェックリストをコピペして全てのテストを実施する
   - 全テストに通ったら github のタグに正式リリース用のタグを追加する
   - ビルドイメージを公開してアナウンス
-
+    - ファイル名は Raspbian 同様に YYYY-MM-DD-chirimen.img / YYYY-MM-DD-chirimen.zip とする
+    − [リリースファイルへのリダイレクト定義](https://github.com/chirimen-oh/r.chirimen.org/blob/master/_redirects) 書き換えも忘れずに。
 
 # 1. ソース直す
 
