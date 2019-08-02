@@ -1,30 +1,29 @@
 # リリース作業時のチェックリストです
-## githubリポジトリでのチェック
-- [ ] release.shを実行し、zipファイルが更新されていること
+リリース手順全体の流れは [Release ページ](Release) を参照してください。このページではリリース前テストのチェックリストだけを掲載しています。
+
+## gc.zip, _gc.zip の Netlify ビルドの確認
+- [ ] release.sh で作成する [gc.zip](https://r.chirimen.org/gc.zip) と [_gc.zip](https://r.chirimen.org/_gc.zip) が [Netlify Deploy](https://app.netlify.com/sites/chirimen-raspi3-gc/deploys) で正しくビルドされていること
+release.shを実行し、zipファイルが更新されていること
 ## SDイメージが正しく動くこと
-- [ ] zip化されたSDイメージの解凍
-- [ ] SDイメージのSDへの焼きこみ
-- [ ] 焼きこんだSDイメージの正常起動
-- [ ] パーティションの自動拡張
+- [ ] zip 化された SD イメージが OS 標準ツールで解凍できる
+- [ ] SD イメージを [Etcher](https://www.balena.io/etcher/) で 16GB の micro SD に書き込める
+- [ ] 焼きこんだ SD イメージを Raspberry Pi の 3B と 3B+ で起動できること
+- [ ] 初回起動時にパーティションの自動拡張が行われること
 
 ## コンテンツ・外部リンクに誤りがないこと
-- [ ] デスクトップ壁紙左下の日時が更新されていること
-- [ ] ブックマークのリンクが正しくアクセスできること
-  - [ ] Local Contents
-  - [ ] Examples/JSBin (via r.chirimen.org)
-  - [ ] tutorials/github (rawgit)
-- [ ] Topコンテンツ
-- [ ] Examplesインデックスコンテンツ(全てのExamplesへの正しくアクセスできるリンクがあること)
- - [ ] 回路図もしくは解説ページ
- - [ ] Local Examples
- - [ ] jsBin (via w.chirimen.org)
+- [ ] http://localhost/ のビルド日付 (env.version) が正しく表示されていること
+- [ ] ブックマークのリンクにすべて正しくアクセスできること
+- [ ] http://localhost/ のコンテンツに問題がないこと
+  - [ ] Top
+  - [ ] Examples (全てのExamplesへの正しくアクセスできるリンクがあること)
+    - 回路図、ローカルデモ、JSBin, CSB (CodeSandbox)
 
-## Local Examplesが正しく動くこと
-- [ ] GPIO 
-  - [ ] Partial Test Pass : GPIO-Blink 及び GPIO-Button
-  - [ ] Full Test Pass : 全てのExamplesが動作すること
-- [ ] I2C
-  - [ ] Partial Test Pass : 2C-ADT7410を含む少なくとも二つ以上のExamplesが動作すること
-  - [ ] Full Test Pass : I2C-canzasi-blink及びI2C-arduino-steppingMotorを除く全てのExamplesが動作すること 
-- 個別のページを一つずつ開くのは面倒なので http://localhost/testSet/testAll.html を開いてフルテスト専用ボード(@webDINO) を用いてテストを行うと良い
+## ローカル Examples が正しく動くこと
+- [ ] Basic BPIO Examples
+  - [ ] Partial Test : GPIO-Blink 及び GPIO-Button
+  - [ ] Full Test : すべての Basic GPIO Examples が動作すること
+- [ ] Basic I2C Examples
+  - [ ] Partial Test : I2C-detect, 2C-ADT7410 その他複数の Example が動作すること
+  - [ ] Full Test : すべての Basic I2C Example が動作すること
+- 個別のページを一つずつ開くのは面倒なので http://localhost/testSet/testAll.html を開いてフルテスト専用ボード (WebDINO オフィス保管) を用いてテストを行うと良い
   - testAll.html は file:// で開くとセキュリティ制限で iframe 内の制御ができないため localhost でホストしている方を使うこと。
