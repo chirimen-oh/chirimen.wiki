@@ -15,7 +15,7 @@
     - ブックマークや example 一覧ページなどは JSBin にリダイレクト URL (http://r.chirimen.org/...) でリンクしているので変更不要。
   - example を追加・削除した場合:
     - [URL のリダイレクト定義](https://github.com/chirimen-oh/r.chirimen.org/blob/master/_redirects)、[examples 一覧ページ](https://github.com/chirimen-oh/chirimen-raspi3/tree/master/gc/top/examples) 等への追加・削除を忘れずに
-  - example から polyfill やデバイスドライバは [[npm module にして package.json]] を用意し、 インストールした node_modules 配下のものを読み込むようにしてください。これは [CodeSandbox が node_module 配下のファイルをリポジトリにコミットしていなければ読み込めない問題](https://github.com/chirimen-oh/chirimen-raspi3/issues/68#issuecomment-516414991) があるためです。
+  - example から polyfill やデバイスドライバは [[npm module にして package.json を用意]]し、 インストールした node_modules 配下のものを読み込むようにしてください。これは [CodeSandbox が node_module 配下のファイルをリポジトリにコミットしていなければ読み込めない問題](https://github.com/chirimen-oh/chirimen-raspi3/issues/68#issuecomment-516414991) があるためです。
     - JSBIN上のpolyfill.js, I2Cデバイスドライバ.jsのリンク先については　https://github.com/chirimen-oh/chirimen-raspi3/issues/47 の検討結果に準拠してください。
   - gc 配下のファイルだけでなく JSBin のファイルの更新も忘れずに
   - [examples ページ](http://chirimen.org/chirimen-raspi3/gc/top/examples/) とそのリンク先のチェックも忘れずに
