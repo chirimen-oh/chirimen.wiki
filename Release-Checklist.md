@@ -27,3 +27,7 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] Full Test : すべての Basic I2C Example が動作すること
 - 個別のページを一つずつ開くのは面倒なので http://localhost/testSet/testAll.html を開いてフルテスト専用ボード (WebDINO オフィス保管) を用いてテストを行うと良い
   - testAll.html は file:// で開くとセキュリティ制限で iframe 内の制御ができないため localhost でホストしている方を使うこと。
+
+## CHIRIMEN with micro:bit と連携できること
+- [ ] Chromium の Web Bluetooth (about:flags の Experimental Web Features) がオンになっていること
+- [ ] CHIRIMEN サポートプログラムの書き込まれた micro:bit とペアリング出来ること
