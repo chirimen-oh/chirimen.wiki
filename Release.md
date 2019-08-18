@@ -74,7 +74,7 @@ env/ をカレントに変更して、`release.sh` を実行すると、`release
 ## SDイメージ作成
 * [Raspbian](https://www.raspberrypi.org/downloads/raspbian/) imgでSDイメージ作成し起動
 * setup.sh
-* Chromium の Web Bluetooth を有効化 (about:flags で Experimental Web Features を有効化)
+* Chromium の Web Bluetooth を有効化 (about:flags で Experimental Web Platform Features を有効化)
 * CHIRIMENイメージ作成：[ここを参照](https://github.com/chirimen-oh/chirimen-raspi3/wiki/SD-image-file-creation#user-content-%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82-using-pishrink)
 
 おつかれさまでした。
