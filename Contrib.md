@@ -1,3 +1,7 @@
+# コミュニティメンバーが開発したデバイスのドライバーの追加方法
+
+[CHIRIMEN Drivers へのコントリビュート方法](https://chirimen.org/chirimen-drivers/CONTRIBUTING)を参照してください。
+
 # 公式な検証前の、コミュニティメンバーが開発し個人的に確認したサンプルやデバイスの登録方法
 * /gc/contrib/ に登録する
 * /gc/contrib/ 下への追加は[リリース手順](Release)に依らず行って構いません。
