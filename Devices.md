@@ -29,3 +29,12 @@ ver.2017/10/17で動作確認(VDD 5V接続)
 
 ドライバ: https://github.com/chirimen-oh/chirimen-raspi3/blob/84ad6ee932a11b871f91fe026f7fed027b74bdf3/_gc/unsupported/gc/drivers/i2c-SRF02.js
 サンプルコード: https://github.com/chirimen-oh/chirimen-raspi3/tree/84ad6ee932a11b871f91fe026f7fed027b74bdf3/_gc/unsupported/gc/i2c/i2c-SRF02
+
+### 今後サポートしていきたいデバイス(satakagi)
+* HTU21D
+* MAX30102
+* APDS-9930
+* APDS-9960 
+* MLX90614
+* MLX90640
+* INA219
