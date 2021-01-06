@@ -32,3 +32,47 @@ release.shを実行し、zipファイルが更新されていること
 ## CHIRIMEN with micro:bit と連携できること
 - [ ] Chromium の Web Bluetooth (about:flags の Experimental Web Features) がオンになっていること
 - [ ] CHIRIMEN サポートプログラムの書き込まれた micro:bit とペアリング出来ること
+
+## フルテストメモ用チェックリスト
+- GPIO
+  - [ ] GPIO blinkAll
+  - [ ] GPIO buttonAll
+- I2C 基礎
+  - [ ] I2C detect
+  - [ ] SHT30
+  - [ ] ADT7410
+- I2C
+  - [ ] ADS1015
+  - [ ] ADS1115
+  - [ ] AK8963
+  - [ ] AMG8833
+  - [ ] APDS9960
+  - [ ] BH1750
+  - [ ] BME280
+  - [ ] BMP180
+  - [ ] BMP280
+  - [ ] CCS811
+  - [ ] INA219
+  - [ ] MLX90614
+  - [ ] MPU6050
+  - [ ] MPU6500
+  - [ ] NEOPIXEL-I2C
+  - [ ] PCA9685
+  - [ ] PCF8591
+  - [ ] S11059
+  - [ ] TCA9548A
+  - [ ] TCS34725
+  - [ ] VEML6070
+  - [ ] VL53L0X
+  - [ ] VL53L1X
+- I2C (other)
+  - [ ] ARDUINO-STEPPING-MOTOR
+  - [ ] CANZASI
+  - [ ] GP2YOE03
+  - [ ] SEESAW
+- Grove
+  - [ ] Accelerometer
+  - [ ] Light
+  - [ ] Gesture (PAJ7620U2)
+  - [ ] Touch
+  - [ ] Oled Display (SSD1308)
