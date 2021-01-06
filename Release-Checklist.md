@@ -44,7 +44,6 @@ release.shを実行し、zipファイルが更新されていること
 - I2C
   - [ ] ADS1015
   - [ ] ADS1115
-  - [ ] AK8963
   - [ ] AMG8833
   - [ ] APDS9960
   - [ ] BH1750
@@ -56,7 +55,9 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] MLX90614
   - [ ] MPU6050
   - [ ] MPU6500
+  - [ ] MPU9250 (MPU6500 + AK8963)
   - [ ] NEOPIXEL-I2C
+  - [ ] PAJ7620U2 (= Grove Gesture)
   - [ ] PCA9685
   - [ ] PCF8591
   - [ ] S11059
