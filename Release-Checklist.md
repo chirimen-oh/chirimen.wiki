@@ -34,6 +34,7 @@ release.shを実行し、zipファイルが更新されていること
 - [ ] CHIRIMEN サポートプログラムの書き込まれた micro:bit とペアリング出来ること
 
 ## フルテストメモ用チェックリスト
+
 - GPIO
   - [ ] GPIO blinkAll
   - [ ] GPIO buttonAll
@@ -77,3 +78,8 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] Gesture (PAJ7620U2)
   - [ ] Touch
   - [ ] Oled Display (SSD1308)
+- RasPi x micro:bit
+  - [ ] 内蔵センサー
+  - [ ] i2c detect
+  - [ ] SHT30
+  - [ ] ADT7410
