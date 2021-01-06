@@ -23,10 +23,11 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] Partial Test : GPIO-Blink 及び GPIO-Button
   - [ ] Full Test : すべての Basic GPIO Examples が動作すること
 - [ ] Basic I2C Examples
-  - [ ] Partial Test : I2C-detect, 2C-ADT7410 その他複数の Example が動作すること
+  - [ ] Partial Test : I2C-detect, I2C-SHT30, I2C-ADT7410 その他複数の Example が動作すること
   - [ ] Full Test : すべての Basic I2C Example が動作すること
 - 個別のページを一つずつ開くのは面倒なので http://localhost/testSet/testAll.html を開いてフルテスト専用ボード (WebDINO オフィス保管) を用いてテストを行うと良い
   - testAll.html は file:// で開くとセキュリティ制限で iframe 内の制御ができないため localhost でホストしている方を使うこと。
+  - RasPi4 では初期手作りフルテストボードはヒートシンクと干渉して使えないことに注意
 
 ## CHIRIMEN with micro:bit と連携できること
 - [ ] Chromium の Web Bluetooth (about:flags の Experimental Web Features) がオンになっていること
