@@ -54,7 +54,6 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] INA219
   - [ ] MLX90614
   - [ ] MPU6050
-  - [ ] MPU6500
   - [ ] MPU9250 (MPU6500 + AK8963)
   - [ ] NEOPIXEL-I2C
   - [ ] PAJ7620U2 (= Grove Gesture)
