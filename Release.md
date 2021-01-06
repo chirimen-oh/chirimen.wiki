@@ -1,4 +1,4 @@
-# CHIRIMEN for Raspberry Pi 3 リリース手順
+# CHIRIMEN for Raspberry Pi リリース手順
 
 基本的に下記 1,2 のフローを回します。
 
@@ -76,5 +76,12 @@ env/ をカレントに変更して、`release.sh` を実行すると、`release
 * setup.sh
 * Chromium の Web Bluetooth を有効化 (about:flags で Experimental Web Platform Features を有効化)
 * CHIRIMENイメージ作成：[ここを参照](https://github.com/chirimen-oh/chirimen-raspi3/wiki/SD-image-file-creation#user-content-%E8%87%AA%E5%8B%95%E5%8C%96%E3%81%A7%E3%81%8D%E3%82%8B%E3%81%8B%E3%82%82-using-pishrink)
+
+## 公開
+
+[Google Drive](https://drive.google.com/drive/u/0/folders/1s8Aa0XCrJWxiHFn_UFBCHThOSgj6meCp) にファイルを入れると 10 分ごとの rclone による sync で http://download.chirimen.org/ 配下に公開される。
+
+正式にリリースしたら、最新 SD Image ファイルへのリダイレクト設定を [r.chirimen.org の _redirects](https://github.com/chirimen-oh/r.chirimen.org/blob/master/_redirects) で定義しているのでそちらを書き換える。
+
 
 おつかれさまでした。
