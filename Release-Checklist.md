@@ -44,9 +44,9 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] ADT7410
 - IoT Tinkering Sensor Box
   - [ ] ADS1115
-  - [ ] AMG8833
+  - [ ] AMG8833 (I2C アドレスに注意)
   - [ ] BH1750
-  - [ ] BME280
+  - [ ] BME280 (I2C アドレスに注意)
   - [ ] MLX90614
   - [ ] Neopixcel Driver + WS2812
   - [ ] PCA9685 + SG90
