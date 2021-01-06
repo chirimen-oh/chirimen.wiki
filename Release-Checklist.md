@@ -63,7 +63,6 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] PAJ7620U2 (= Grove Gesture)
   - [ ] PCF8591
   - [ ] S11059
-  - [ ] TCA9548A
   - [ ] TCS34725
   - [ ] VEML6070
   - [ ] VL53L1X
@@ -72,6 +71,7 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] CANZASI
   - [ ] GP2YOE03
   - [ ] SEESAW
+  - [ ] TCA9548A
 - Grove
   - [ ] Accelerometer
   - [ ] Light
