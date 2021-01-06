@@ -41,29 +41,30 @@ release.shを実行し、zipファイルが更新されていること
   - [ ] I2C detect
   - [ ] SHT30
   - [ ] ADT7410
-- I2C
-  - [ ] ADS1015
+- IoT Tinkering Sensor Box
   - [ ] ADS1115
   - [ ] AMG8833
-  - [ ] APDS9960
   - [ ] BH1750
   - [ ] BME280
+  - [ ] MLX90614
+  - [ ] Neopixcel Driver + WS2812
+  - [ ] PCA9685 + SG90
+  - [ ] VL53L0X
+- I2C
+  - [ ] ADS1015
+  - [ ] APDS9960
   - [ ] BMP180
   - [ ] BMP280
   - [ ] CCS811
   - [ ] INA219
-  - [ ] MLX90614
   - [ ] MPU6050
   - [ ] MPU9250 (MPU6500 + AK8963)
-  - [ ] NEOPIXEL-I2C
   - [ ] PAJ7620U2 (= Grove Gesture)
-  - [ ] PCA9685
   - [ ] PCF8591
   - [ ] S11059
   - [ ] TCA9548A
   - [ ] TCS34725
   - [ ] VEML6070
-  - [ ] VL53L0X
   - [ ] VL53L1X
 - I2C (other)
   - [ ] ARDUINO-STEPPING-MOTOR
