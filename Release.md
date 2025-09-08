@@ -81,6 +81,4 @@ env/ をカレントに変更して、`release.sh` を実行すると、`release
 
 [Google Drive](https://drive.google.com/drive/folders/1s8Aa0XCrJWxiHFn_UFBCHThOSgj6meCp) にファイルを入れる。
 
-正式にリリースしたら、最新 SD Image ファイルへのリダイレクト設定を [r.chirimen.org の _redirects](https://github.com/chirimen-oh/r.chirimen.org/blob/master/_redirects) で定義しているのでそちらを書き換える。
-
 おつかれさまでした。
